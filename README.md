@@ -63,12 +63,3 @@ Based on the dashboard metrics, several observations can be made:
 ## Conclusion
 
 By combining deal volume, average deal value, win rate, pipeline duration, and pipeline performance visualization, the project provides a consolidated overview of sales operations.
-
-
-
-
-## Conclusion
-
-This project demonstrates the application of Power BI in business intelligence and sales performance monitoring. It brings together key sales indicators and visualizations to provide a consolidated overview of pipeline performance.
-
-The project reflects practical applications of data visualization, KPI monitoring, and business performance analysis using Microsoft Power BI.
